@@ -1,0 +1,6 @@
+{
+  "name": "Interviewer",
+  "description": "Real-time AI mock interview coach for LeetCode-style coding and system design interviews.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
